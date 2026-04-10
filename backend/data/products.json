@@ -1,0 +1,1501 @@
+{
+  "royal-suits": {
+    "title": "Suits & Tailoring",
+    "description": "Bespoke suits and premium tailoring for the distinguished gentleman",
+    "products": [
+      {
+        "id": 201,
+        "name": "Royal Oxford Suit",
+        "brand": "Kingsmen Tailors",
+        "price": "₹28,500",
+        "rating": 4.9,
+        "image": "/images/Royal Oxford Suit.jpg",
+        "description": "Premium double-breasted suit in fine wool",
+        "category": "royal-suits"
+      },
+      {
+        "id": 202,
+        "name": "Charcoal Grey Tuxedo",
+        "brand": "Royal Formal",
+        "price": "₹32,000",
+        "rating": 4.8,
+        "image": "/images/Charcoal Grey Tuxedo.jpg",
+        "description": "Classic three-piece tuxedo for grand occasions",
+        "category": "royal-suits"
+      },
+      {
+        "id": 203,
+        "name": "Classic Navy Blazer",
+        "brand": "Kingsmen Tailors",
+        "price": "₹14,500",
+        "rating": 4.7,
+        "image": "/images/Classic Navy Blazer.jpg",
+        "description": "Italian wool blazer with gold-tone buttons",
+        "category": "royal-suits"
+      },
+      {
+        "id": 204,
+        "name": "Velvet Smoking Jacket",
+        "brand": "Royal Formal",
+        "price": "₹22,000",
+        "rating": 4.9,
+        "image": "/images/Velvet Smoking Jacket.jpg",
+        "description": "Luxurious velvet jacket with quilted lining",
+        "category": "royal-suits"
+      },
+      {
+        "id": 205,
+        "name": "Pinstripe Executive Suit",
+        "brand": "Kingsmen Tailors",
+        "price": "₹26,500",
+        "rating": 4.8,
+        "image": "/images/Pinstripe Executive Suit.jpg",
+        "description": "Sharp pinstripe suit for board meetings",
+        "category": "royal-suits"
+      },
+      {
+        "id": 206,
+        "name": "Linen Summer Suit",
+        "brand": "Royal Formal",
+        "price": "₹15,000",
+        "rating": 4.5,
+        "image": "/images/Linen Summer Suit.jpg",
+        "description": "Breathable linen suit for outdoor events",
+        "category": "royal-suits"
+      },
+      {
+        "id": 207,
+        "name": "Double-Breasted Overcoat",
+        "brand": "Kingsmen Tailors",
+        "price": "₹19,800",
+        "rating": 4.9,
+        "image": "/images/Double-Breasted Overcoat.jpg",
+        "description": "Pure cashmere overcoat for winters",
+        "category": "royal-suits"
+      },
+      {
+        "id": 208,
+        "name": "Prince of Wales Suit",
+        "brand": "Heritage Suits",
+        "price": "₹24,200",
+        "rating": 4.7,
+        "image": "/images/Prince of Wales Suit.jpg",
+        "description": "Classic grey plaid suit with modern fit",
+        "category": "royal-suits"
+      },
+      {
+        "id": 209,
+        "name": "Velvet Peak Lapel Blazer",
+        "brand": "Royal Formal",
+        "price": "₹17,500",
+        "rating": 4.8,
+        "image": "/images/Velvet Peak Lapel Blazer.jpg",
+        "description": "Midnight blue velvet for evening parties",
+        "category": "royal-suits"
+      },
+      {
+        "id": 210,
+        "name": "Herringbone Tweed Suit",
+        "brand": "Kingsmen Tailors",
+        "price": "₹21,000",
+        "rating": 4.6,
+        "image": "/images/Herringbone Tweed Suit.jpg",
+        "description": "Rugged yet refined tweed for day wear",
+        "category": "royal-suits"
+      },
+      {
+        "id": 211,
+        "name": "Checkered Formal Suit",
+        "brand": "Kingsmen Tailors",
+        "price": "₹25,000",
+        "rating": 4.7,
+        "image": "/images/Checkered Formal Suit.jpg",
+        "description": "Gingham check wool suit for personality",
+        "category": "royal-suits"
+      },
+      {
+        "id": 212,
+        "name": "Italian Slim Fit Suit",
+        "brand": "Royal Formal",
+        "price": "₹29,500",
+        "rating": 4.9,
+        "image": "/images/Italian Slim Fit Suit.jpg",
+        "description": "Modern slim cut in deep burgundy",
+        "category": "royal-suits"
+      },
+      {
+        "id": 213,
+        "name": "Designer Wedding Tux",
+        "brand": "Kingsmen Tailors",
+        "price": "₹45,000",
+        "rating": 5,
+        "image": "/images/Designer Wedding Tux.jpg",
+        "description": "Bespoke wedding tuxedo with silk lapels",
+        "category": "royal-suits"
+      },
+      {
+        "id": 214,
+        "name": "Classic Black Business Suit",
+        "brand": "Royal Formal",
+        "price": "₹22,000",
+        "rating": 4.6,
+        "image": "/images/Classic Black Business Suit.jpg",
+        "description": "Everyday black suit for professionals",
+        "category": "royal-suits"
+      },
+      {
+        "id": 215,
+        "name": "Sand Linen Explorer",
+        "brand": "Heritage Suits",
+        "price": "₹18,500",
+        "rating": 4.6,
+        "image": "/images/Sand Linen Explorer.jpg",
+        "description": "Lightweight linen for travel and resort",
+        "category": "royal-suits"
+      },
+      {
+        "id": 216,
+        "name": "Midnight Blue Classic",
+        "brand": "Kingsmen Tailors",
+        "price": "₹27,000",
+        "rating": 4.8,
+        "image": "/images/Midnight Blue Classic.jpg",
+        "description": "The quintessential navy suit for any event",
+        "category": "royal-suits"
+      },
+      {
+        "id": 217,
+        "name": "Grey Heritage Suit",
+        "brand": "Royal Formal",
+        "price": "₹24,500",
+        "rating": 4.7,
+        "image": "/images/Grey Heritage Suit.jpg",
+        "description": "Traditional cut in high-twist wool",
+        "category": "royal-suits"
+      },
+      {
+        "id": 218,
+        "name": "Tan Polo Master",
+        "brand": "Heritage Suits",
+        "price": "₹16,500",
+        "rating": 4.5,
+        "image": "/images/Tan Polo Master.jpg",
+        "description": "Relaxed tan suit for daytime elegance",
+        "category": "royal-suits"
+      },
+      {
+        "id": 219,
+        "name": "Emerald Evening Blazer",
+        "brand": "Kingsmen Tailors",
+        "price": "₹19,500",
+        "rating": 4.9,
+        "image": "/images/Emerald Evening Blazer.jpg",
+        "description": "Modern emerald green for the bold",
+        "category": "royal-suits"
+      },
+      {
+        "id": 220,
+        "name": "Classic Grey Flannel",
+        "brand": "Heritage Suits",
+        "price": "₹23,800",
+        "rating": 4.7,
+        "image": "/images/Classic Grey Flannel.jpg",
+        "description": "Soft flannel suit for the heritage look",
+        "category": "royal-suits"
+      }
+    ]
+  },
+  "luxury-watches": {
+    "title": "Accessories",
+    "description": "Timepieces, ties, belts and premium accessories for the modern gentleman",
+    "products": [
+      {
+        "id": 301,
+        "name": "Midnight Gold Chronograph",
+        "brand": "Royal Timepieces",
+        "price": "₹8,500",
+        "rating": 5,
+        "image": "/images/Midnight Gold Chronograph.jpg",
+        "description": "Swiss movement with 18k gold bezel",
+        "category": "luxury-watches"
+      },
+      {
+        "id": 302,
+        "name": "Classic Silver Link",
+        "brand": "Royal Timepieces",
+        "price": "₹12,500",
+        "rating": 4.8,
+        "image": "/images/Classic Silver Link.jpg",
+        "description": "Brushed steel with sapphire glass",
+        "category": "luxury-watches"
+      },
+      {
+        "id": 303,
+        "name": "Executive Leather Belt",
+        "brand": "Heritage Leather",
+        "price": "₹2,250",
+        "rating": 4.7,
+        "image": "/images/Executive Leather Belt.jpg",
+        "description": "Full-grain leather with brass buckle",
+        "category": "luxury-watches"
+      },
+      {
+        "id": 304,
+        "name": "Cashmere Winter Scarf",
+        "brand": "Regal Accessories",
+        "price": "₹3,850",
+        "rating": 4.6,
+        "image": "/images/Cashmere Winter Scarf.jpg",
+        "description": "Ultra-soft charcoal cashmere",
+        "category": "luxury-watches"
+      },
+      {
+        "id": 305,
+        "name": "Aviator Classic Frames",
+        "brand": "Prestige Eyewear",
+        "price": "₹4,500",
+        "rating": 4.9,
+        "image": "/images/Aviator Classic Frames.jpg",
+        "description": "Polarized aviators in classic gold",
+        "category": "luxury-watches"
+      },
+      {
+        "id": 306,
+        "name": "Rose Gold Minimalist",
+        "brand": "Royal Timepieces",
+        "price": "₹9,200",
+        "rating": 4.8,
+        "image": "/images/Rose Gold Minimalist.jpg",
+        "description": "Ultra-slim watch with white dial",
+        "category": "luxury-watches"
+      },
+      {
+        "id": 307,
+        "name": "Designer Silk Tie",
+        "brand": "Regal Accessories",
+        "price": "₹1,800",
+        "rating": 4.5,
+        "image": "/images/Designer Silk Tie.jpg",
+        "description": "Italian silk with royal patterns",
+        "category": "luxury-watches"
+      },
+      {
+        "id": 308,
+        "name": "Leather Bifold Wallet",
+        "brand": "Heritage Leather",
+        "price": "₹2,600",
+        "rating": 4.8,
+        "image": "/images/Leather Bifold Wallet.jpg",
+        "description": "Premium leather with card protection",
+        "category": "luxury-watches"
+      },
+      {
+        "id": 309,
+        "name": "Silver Skeleton Watch",
+        "brand": "Royal Timepieces",
+        "price": "₹15,800",
+        "rating": 4.9,
+        "image": "/images/Silver Skeleton Watch.jpg",
+        "description": "Automatic movement with exposed gears",
+        "category": "luxury-watches"
+      },
+      {
+        "id": 310,
+        "name": "Gold Plated Cufflinks",
+        "brand": "Regal Accessories",
+        "price": "₹3,500",
+        "rating": 5,
+        "image": "/images/Gold Plated Cufflinks.jpg",
+        "description": "Bespoke gold cufflinks with onyx",
+        "category": "luxury-watches"
+      },
+      {
+        "id": 311,
+        "name": "Black Leather Watch",
+        "brand": "Royal Timepieces",
+        "price": "₹7,800",
+        "rating": 4.6,
+        "image": "/images/Black Leather Watch.jpg",
+        "description": "Classic black leather and steel case",
+        "category": "luxury-watches"
+      },
+      {
+        "id": 312,
+        "name": "Slim Card Holder",
+        "brand": "Heritage Leather",
+        "price": "₹1,450",
+        "rating": 4.7,
+        "image": "/images/Slim Card Holder.jpg",
+        "description": "Minimalist front pocket wallet",
+        "category": "luxury-watches"
+      },
+      {
+        "id": 313,
+        "name": "Silver Tie Clip",
+        "brand": "Regal Accessories",
+        "price": "₹950",
+        "rating": 4.8,
+        "image": "/images/Silver Tie Clip.jpg",
+        "description": "Sterling silver brushed tie bar",
+        "category": "luxury-watches"
+      },
+      {
+        "id": 314,
+        "name": "Sport Diver Watch",
+        "brand": "Royal Timepieces",
+        "price": "₹11,400",
+        "rating": 4.7,
+        "image": "/images/Sport Diver Watch.jpg",
+        "description": "Professional diving watch with luminescent dial",
+        "category": "luxury-watches"
+      },
+      {
+        "id": 315,
+        "name": "Designer Lapel Pin",
+        "brand": "Regal Accessories",
+        "price": "₹1,200",
+        "rating": 4.5,
+        "image": "/images/Designer Lapel Pin.jpg",
+        "description": "Artistic enamel pin for suit lapels",
+        "category": "luxury-watches"
+      },
+      {
+        "id": 316,
+        "name": "Reversible Suit Belt",
+        "brand": "Heritage Leather",
+        "price": "₹2,500",
+        "rating": 4.4,
+        "image": "/images/Reversible Suit Belt.jpg",
+        "description": "Black and brown twin-color belt",
+        "category": "luxury-watches"
+      },
+      {
+        "id": 317,
+        "name": "Vintage Tank Watch",
+        "brand": "Royal Timepieces",
+        "price": "₹14,800",
+        "rating": 4.8,
+        "image": "/images/Vintage Tank Watch.jpg",
+        "description": "Square case inspired by the early 1900s",
+        "category": "luxury-watches"
+      },
+      {
+        "id": 318,
+        "name": "Midnight Steel Diver",
+        "brand": "Royal Timepieces",
+        "price": "₹10,500",
+        "rating": 4.9,
+        "image": "/images/Midnight Steel Diver.jpg",
+        "description": "Brushed steel diver watch with black bezel",
+        "category": "luxury-watches"
+      },
+      {
+        "id": 319,
+        "name": "Pure Silk Scarf",
+        "brand": "Regal Accessories",
+        "price": "₹4,200",
+        "rating": 4.7,
+        "image": "/images/Pure Silk Scarf.jpg",
+        "description": "Premium silk scarf for winter formal",
+        "category": "luxury-watches"
+      },
+      {
+        "id": 320,
+        "name": "Gold Minimal Watch",
+        "brand": "Royal Timepieces",
+        "price": "₹11,406",
+        "rating": 4.9,
+        "image": "/images/Gold Minimal Watch.jpg",
+        "description": "Pure gold-tone watch with mesh band",
+        "category": "luxury-watches"
+      }
+    ]
+  },
+  "fine-footwear": {
+    "title": "Fine Footwear",
+    "description": "Handcrafted shoes and slippers for the discerning gentleman",
+    "products": [
+      {
+        "id": 401,
+        "name": "Emperor Oxford Shoes",
+        "brand": "Crown Footwear",
+        "price": "₹8,900",
+        "rating": 4.9,
+        "image": "/images/Emperor Oxford Shoes.jpg",
+        "description": "Goodyear-welted calfskin oxfords",
+        "category": "fine-footwear"
+      },
+      {
+        "id": 402,
+        "name": "Classic Leather Loafers",
+        "brand": "Crown Footwear",
+        "price": "₹6,500",
+        "rating": 4.7,
+        "image": "/images/Classic Leather Loafers.jpg",
+        "description": "Penny loafers in polished calfskin",
+        "category": "fine-footwear"
+      },
+      {
+        "id": 403,
+        "name": "Handcrafted Brogues",
+        "brand": "Crown Footwear",
+        "price": "₹7,200",
+        "rating": 4.8,
+        "image": "/images/Handcrafted Brogues.jpg",
+        "description": "Traditional wingtip brogues in tan",
+        "category": "fine-footwear"
+      },
+      {
+        "id": 404,
+        "name": "Suede Chelsea Boots",
+        "brand": "Rugged Elite",
+        "price": "₹9,500",
+        "rating": 4.9,
+        "image": "/images/Suede Chelsea Boots.jpg",
+        "description": "Premium suede boots with elastic side",
+        "category": "fine-footwear"
+      },
+      {
+        "id": 405,
+        "name": "Sand Suede Moccasins",
+        "brand": "Heritage Comfort",
+        "price": "₹4,200",
+        "rating": 4.8,
+        "image": "/images/Sand Suede Moccasins.jpg",
+        "description": "Soft casual shoes for leisure days",
+        "category": "fine-footwear"
+      },
+      {
+        "id": 406,
+        "name": "Dark Tan Derby",
+        "brand": "Crown Footwear",
+        "price": "₹6,800",
+        "rating": 4.7,
+        "image": "/images/Dark Tan Derby.jpg",
+        "description": "Formal derby in burnished mahogany",
+        "category": "fine-footwear"
+      },
+      {
+        "id": 407,
+        "name": "Wingtip Dress Boots",
+        "brand": "Rugged Elite",
+        "price": "₹11,000",
+        "rating": 4.9,
+        "image": "/images/Wingtip Dress Boots.jpg",
+        "description": "Elegant boots with brogue detailing",
+        "category": "fine-footwear"
+      },
+      {
+        "id": 408,
+        "name": "Polished Monk Straps",
+        "brand": "Crown Footwear",
+        "price": "₹8,500",
+        "rating": 4.6,
+        "image": "/images/Polished Monk Straps.jpg",
+        "description": "Double buckle straps for the modern look",
+        "category": "fine-footwear"
+      },
+      {
+        "id": 409,
+        "name": "Casual Leather Chukka",
+        "brand": "Heritage Comfort",
+        "price": "₹5,200",
+        "rating": 4.8,
+        "image": "/images/Casual Leather Chukka.jpg",
+        "description": "Ankle boots in oiled leather",
+        "category": "fine-footwear"
+      },
+      {
+        "id": 410,
+        "name": "Wholecut Tuxedo Shoes",
+        "brand": "Crown Footwear",
+        "price": "₹12,900",
+        "rating": 5,
+        "image": "/images/Wholecut Tuxedo Shoes.jpg",
+        "description": "Seamless mirror-shine dress shoes",
+        "category": "fine-footwear"
+      },
+      {
+        "id": 411,
+        "name": "Suede Tassel Loafers",
+        "brand": "Rugged Elite",
+        "price": "₹7,400",
+        "rating": 4.8,
+        "image": "/images/Suede Tassel Loafers.jpg",
+        "description": "Dark grey suede with tassel detail",
+        "category": "fine-footwear"
+      },
+      {
+        "id": 412,
+        "name": "Vintage Wingtip",
+        "brand": "Heritage Comfort",
+        "price": "₹6,500",
+        "rating": 4.9,
+        "image": "/images/Vintage Wingtip.jpg",
+        "description": "Retro brogue in two-tone brown",
+        "category": "fine-footwear"
+      },
+      {
+        "id": 413,
+        "name": "Urban Leather Boots",
+        "brand": "Rugged Elite",
+        "price": "₹9,800",
+        "rating": 4.5,
+        "image": "/images/Urban Leather Boots.jpg",
+        "description": "Sharp lines for street sophistication",
+        "category": "fine-footwear"
+      },
+      {
+        "id": 414,
+        "name": "Minimalist White Leather",
+        "brand": "Heritage Comfort",
+        "price": "₹4,400",
+        "rating": 4.5,
+        "image": "/images/Minimalist White Leather.jpg",
+        "description": "Clean white low-profile trainers",
+        "category": "fine-footwear"
+      },
+      {
+        "id": 415,
+        "name": "Suede Driving Shoes",
+        "brand": "Crown Footwear",
+        "price": "₹5,500",
+        "rating": 4.8,
+        "image": "/images/Suede Driving Shoes.jpg",
+        "description": "Soft sole for the comfortable drive",
+        "category": "fine-footwear"
+      },
+      {
+        "id": 416,
+        "name": "Brown Cap Toe",
+        "brand": "Heritage Comfort",
+        "price": "₹6,200",
+        "rating": 4.6,
+        "image": "/images/Brown Cap Toe.jpg",
+        "description": "Essential brown shoe for office wear",
+        "category": "fine-footwear"
+      },
+      {
+        "id": 417,
+        "name": "Suede Work Boots",
+        "brand": "Rugged Elite",
+        "price": "₹8,900",
+        "rating": 4.7,
+        "image": "/images/Suede Work Boots.jpg",
+        "description": "Heavy duty but stylish suede boots",
+        "category": "fine-footwear"
+      },
+      {
+        "id": 418,
+        "name": "Embroidered Slippers",
+        "brand": "Royal Formal",
+        "price": "₹7,200",
+        "rating": 4.9,
+        "image": "/images/Embroidered Slippers.jpg",
+        "description": "Black velvet with gold embroidery",
+        "category": "fine-footwear"
+      },
+      {
+        "id": 419,
+        "name": "Calfskin Derby",
+        "brand": "Crown Footwear",
+        "price": "₹8,600",
+        "rating": 4.8,
+        "image": "/images/Calfskin Derby.jpg",
+        "description": "Lace-up derby in premium calf leather",
+        "category": "fine-footwear"
+      },
+      {
+        "id": 420,
+        "name": "Chelsea Masterpiece",
+        "brand": "Rugged Elite",
+        "price": "₹10,800",
+        "rating": 4.9,
+        "image": "/images/Chelsea Masterpiece.jpg",
+        "description": "The perfect black Chelsea boot",
+        "category": "fine-footwear"
+      }
+    ]
+  },
+  "premium-fragrances": {
+    "title": "Premium Fragrances",
+    "description": "Exclusive scents that define sophistication",
+    "products": [
+      {
+        "id": 501,
+        "name": "Royal Oud",
+        "brand": "Noble Scents",
+        "price": "₹6,500",
+        "rating": 5,
+        "image": "/images/Royal Oud.jpg",
+        "description": "Rare aged oud with amber & musk",
+        "category": "premium-fragrances"
+      },
+      {
+        "id": 502,
+        "name": "Midnight Musk",
+        "brand": "Noble Scents",
+        "price": "₹5,200",
+        "rating": 4.8,
+        "image": "/images/Midnight Musk.jpg",
+        "description": "Spicy floral notes with a musky base",
+        "category": "premium-fragrances"
+      },
+      {
+        "id": 503,
+        "name": "Cedar Wood Reserve",
+        "brand": "Noble Scents",
+        "price": "₹4,800",
+        "rating": 4.9,
+        "image": "/images/Cedar Wood Reserve.jpg",
+        "description": "Dry cedar wood notes for a confident man",
+        "category": "premium-fragrances"
+      },
+      {
+        "id": 504,
+        "name": "Amber Noir",
+        "brand": "Noble Scents",
+        "price": "₹5,800",
+        "rating": 4.7,
+        "image": "/images/Amber Noir.jpg",
+        "description": "Intense amber with dark woody base",
+        "category": "premium-fragrances"
+      },
+      {
+        "id": 505,
+        "name": "Citrus Elite",
+        "brand": "Noble Scents",
+        "price": "₹3,500",
+        "rating": 4.5,
+        "image": "/images/Citrus Elite.jpg",
+        "description": "Fresh lemons and oranges medley",
+        "category": "premium-fragrances"
+      },
+      {
+        "id": 506,
+        "name": "Leather Accord",
+        "brand": "Noble Scents",
+        "price": "₹6,200",
+        "rating": 5,
+        "image": "/images/Leather Accord.jpg",
+        "description": "The scent of fine leather and adventure",
+        "category": "premium-fragrances"
+      },
+      {
+        "id": 507,
+        "name": "Vetiver Fresh",
+        "brand": "Noble Scents",
+        "price": "₹4,400",
+        "rating": 4.6,
+        "image": "/images/Vetiver Fresh.jpg",
+        "description": "Green vetiver with spicy pepper",
+        "category": "premium-fragrances"
+      },
+      {
+        "id": 508,
+        "name": "Tobacco Vanilla",
+        "brand": "Noble Scents",
+        "price": "₹7,200",
+        "rating": 4.9,
+        "image": "/images/Tobacco Vanilla.jpg",
+        "description": "Exotic vanilla beans and sweet tobacco",
+        "category": "premium-fragrances"
+      },
+      {
+        "id": 509,
+        "name": "Sandalwood Drift",
+        "brand": "Noble Scents",
+        "price": "₹5,500",
+        "rating": 4.7,
+        "image": "/images/Sandalwood Drift.jpg",
+        "description": "Warm sandalwood from the Indian states",
+        "category": "premium-fragrances"
+      },
+      {
+        "id": 510,
+        "name": "Marine Mist",
+        "brand": "Noble Scents",
+        "price": "₹3,200",
+        "rating": 4.4,
+        "image": "/images/Marine Mist.jpg",
+        "description": "Oceanic breeze for an active lifestyle",
+        "category": "premium-fragrances"
+      },
+      {
+        "id": 511,
+        "name": "Spice Route Royale",
+        "brand": "Noble Scents",
+        "price": "₹4,900",
+        "rating": 4.8,
+        "image": "/images/Spice Route Royale.jpg",
+        "description": "Oriental spices with a gold-tone box",
+        "category": "premium-fragrances"
+      },
+      {
+        "id": 512,
+        "name": "Cactus Flower Noir",
+        "brand": "Noble Scents",
+        "price": "₹5,100",
+        "rating": 4.8,
+        "image": "/images/Cactus Flower Noir.jpg",
+        "description": "Mysterious desert blooming at night",
+        "category": "premium-fragrances"
+      },
+      {
+        "id": 513,
+        "name": "Gin & Tonic Splash",
+        "brand": "Noble Scents",
+        "price": "₹2,800",
+        "rating": 4.2,
+        "image": "/images/Gin & Tonic Splash.jpg",
+        "description": "Crisp and refreshing day scent",
+        "category": "premium-fragrances"
+      },
+      {
+        "id": 514,
+        "name": "Royal Iris Extract",
+        "brand": "Noble Scents",
+        "price": "₹8,400",
+        "rating": 5,
+        "image": "/images/Royal Iris Extract.jpg",
+        "description": "Concentrated iris for the true noble",
+        "category": "premium-fragrances"
+      },
+      {
+        "id": 515,
+        "name": "Oakmoss Reserve",
+        "brand": "Noble Scents",
+        "price": "₹4,700",
+        "rating": 4.6,
+        "image": "/images/Oakmoss Reserve.jpg",
+        "description": "Wet earth and moss following the rain",
+        "category": "premium-fragrances"
+      },
+      {
+        "id": 516,
+        "name": "Black Pepper Bold",
+        "brand": "Noble Scents",
+        "price": "₹3,900",
+        "rating": 4.5,
+        "image": "/images/Black Pepper Bold.jpg",
+        "description": "Spicy pepper with strong silage",
+        "category": "premium-fragrances"
+      },
+      {
+        "id": 517,
+        "name": "Majestic Gold Dust",
+        "brand": "Noble Scents",
+        "price": "₹9,800",
+        "rating": 5,
+        "image": "/images/Majestic Gold Dust.jpg",
+        "description": "Sparkling gold particles in exotic scents",
+        "category": "premium-fragrances"
+      },
+      {
+        "id": 518,
+        "name": "Blue Sea Absolute",
+        "brand": "Noble Scents",
+        "price": "₹3,100",
+        "rating": 4.4,
+        "image": "/images/Blue Sea Absolute.jpg",
+        "description": "Deep blue sea notes for summer heat",
+        "category": "premium-fragrances"
+      },
+      {
+        "id": 519,
+        "name": "Vanilla Bean Legacy",
+        "brand": "Noble Scents",
+        "price": "₹5,200",
+        "rating": 4.8,
+        "image": "/images/Vanilla Bean Legacy.jpg",
+        "description": "The deepest pure vanilla extract",
+        "category": "premium-fragrances"
+      },
+      {
+        "id": 520,
+        "name": "Rose & Oud Mist",
+        "brand": "Noble Scents",
+        "price": "₹6,800",
+        "rating": 4.9,
+        "image": "/images/Rose & Oud Mist.jpg",
+        "description": "Perfect balance of floral and wood",
+        "category": "premium-fragrances"
+      }
+    ]
+  },
+  "collections": {
+    "title": "All Collections",
+    "description": "Discover our complete range of luxury men's fashion",
+    "products": [
+      {
+        "id": 101,
+        "name": "Double-Breasted Royal Suit",
+        "brand": "Kingsmen Tailors",
+        "price": "₹35,000",
+        "rating": 5,
+        "image": "/images/Double-Breasted Royal Suit.jpg",
+        "description": "The pinnacle of formal tailoring in royal navy",
+        "category": "collections"
+      },
+      {
+        "id": 102,
+        "name": "Skeleton Gold Watch",
+        "brand": "Royal Timepieces",
+        "price": "₹18,500",
+        "rating": 4.9,
+        "image": "/images/Skeleton Gold Watch.jpg",
+        "description": "Precision movement meeting exquisite 18k gold",
+        "category": "collections"
+      },
+      {
+        "id": 103,
+        "name": "Calfskin Wholecut Shoes",
+        "brand": "Crown Footwear",
+        "price": "₹12,800",
+        "rating": 5,
+        "image": "/images/Calfskin Wholecut Shoes.jpg",
+        "description": "Seamless construction for the ultimate evening shoe",
+        "category": "collections"
+      },
+      {
+        "id": 104,
+        "name": "Oud Wood Reserve Cologne",
+        "brand": "Noble Scents",
+        "price": "₹8,400",
+        "rating": 4.9,
+        "image": "/images/Oud Wood Reserve Cologne.jpg",
+        "description": "A deep, smoky fragrance that leaves a legacy",
+        "category": "collections"
+      },
+      {
+        "id": 105,
+        "name": "Exotic Leather Briefcase",
+        "brand": "Heritage Leather",
+        "price": "₹22,000",
+        "rating": 5,
+        "image": "/images/Exotic Leather Briefcase.jpg",
+        "description": "Hand-stitched briefcase for the modern CEO",
+        "category": "collections"
+      },
+      {
+        "id": 106,
+        "name": "Midnight Tuxedo Set",
+        "brand": "Royal Formal",
+        "price": "₹42,500",
+        "rating": 4.8,
+        "image": "/images/Midnight Tuxedo Set.jpg",
+        "description": "Complete midnight blue tuxedo with silk accents",
+        "category": "collections"
+      },
+      {
+        "id": 107,
+        "name": "Platinum Link Watch",
+        "brand": "Royal Timepieces",
+        "price": "₹28,600",
+        "rating": 5,
+        "image": "/images/Platinum Link Watch.jpg",
+        "description": "Brushed platinum with sapphire crystal glass",
+        "category": "collections"
+      },
+      {
+        "id": 108,
+        "name": "Monk Strap Elite Boots",
+        "brand": "Rugged Elite",
+        "price": "₹11,400",
+        "rating": 4.7,
+        "image": "/images/Monk Strap Elite Boots.jpg",
+        "description": "Double monk strap boots in burnished leather",
+        "category": "collections"
+      },
+      {
+        "id": 109,
+        "name": "Royal Iris Extract",
+        "brand": "Noble Scents",
+        "price": "₹9,800",
+        "rating": 5,
+        "image": "/images/Royal Iris Extract.jpg",
+        "description": "The rarest iris extract for a regal scent",
+        "category": "collections"
+      },
+      {
+        "id": 110,
+        "name": "Bespoke Silk Scarf",
+        "brand": "Regal Accessories",
+        "price": "₹4,800",
+        "rating": 4.6,
+        "image": "/images/Bespoke Silk Scarf.jpg",
+        "description": "Hand-painted silk scarf for the distinguished man",
+        "category": "collections"
+      },
+      {
+        "id": 111,
+        "name": "Italian Slim Suit",
+        "brand": "Kingsmen Tailors",
+        "price": "₹29,800",
+        "rating": 4.9,
+        "image": "/images/Italian Slim Suit.jpg",
+        "description": "Sharp charcoal suit with tailored Italian cut",
+        "category": "collections"
+      },
+      {
+        "id": 112,
+        "name": "Rose Gold Dress Watch",
+        "brand": "Royal Timepieces",
+        "price": "₹14,500",
+        "rating": 4.8,
+        "image": "/images/Rose Gold Dress Watch.jpg",
+        "description": "Minimalist elegance in refined rose gold",
+        "category": "collections"
+      },
+      {
+        "id": 113,
+        "name": "Heritage Chelsea Boots",
+        "brand": "Crown Footwear",
+        "price": "₹9,200",
+        "rating": 4.8,
+        "image": "/images/Heritage Chelsea Boots.jpg",
+        "description": "Premium black leather Chelsea boots",
+        "category": "collections"
+      },
+      {
+        "id": 114,
+        "name": "Amber Noir Absolute",
+        "brand": "Noble Scents",
+        "price": "₹6,800",
+        "rating": 4.7,
+        "image": "/images/Amber Noir Absolute.jpg",
+        "description": "Intense dark amber and woody notes",
+        "category": "collections"
+      },
+      {
+        "id": 115,
+        "name": "Full-Grain Leather Duffle",
+        "brand": "Heritage Leather",
+        "price": "₹18,500",
+        "rating": 4.9,
+        "image": "/images/Full-Grain Leather Duffle.jpg",
+        "description": "Travel in style with our premium leather duffle",
+        "category": "collections"
+      },
+      {
+        "id": 116,
+        "name": "Prince of Wales Suit",
+        "brand": "Heritage Suits",
+        "price": "₹26,400",
+        "rating": 4.7,
+        "image": "/images/Prince of Wales Suit.jpg",
+        "description": "Classic grey plaid pattern for professionals",
+        "category": "collections"
+      },
+      {
+        "id": 117,
+        "name": "Diver Special Edition",
+        "brand": "Royal Timepieces",
+        "price": "₹16,800",
+        "rating": 4.9,
+        "image": "/images/Diver Special Edition.jpg",
+        "description": "Reliable 500m water resistance in brushed steel",
+        "category": "collections"
+      },
+      {
+        "id": 118,
+        "name": "Suede Tassel Loafers",
+        "brand": "Rugged Elite",
+        "price": "₹8,400",
+        "rating": 4.8,
+        "image": "/images/Suede Tassel Loafers.jpg",
+        "description": "Hand-sewn suede loafers in dark mahogany",
+        "category": "collections"
+      },
+      {
+        "id": 119,
+        "name": "Majestic Musk cologne",
+        "brand": "Noble Scents",
+        "price": "₹5,200",
+        "rating": 4.8,
+        "image": "/images/Majestic Musk cologne.jpg",
+        "description": "Refreshing floral notes with a musky depth",
+        "category": "collections"
+      },
+      {
+        "id": 120,
+        "name": "Gold Plated Cufflink Duo",
+        "brand": "Regal Accessories",
+        "price": "₹3,900",
+        "rating": 4.9,
+        "image": "/images/Gold Plated Cufflink Duo.jpg",
+        "description": "Signature cufflinks for the formal expert",
+        "category": "collections"
+      }
+    ]
+  },
+  "shirts": {
+    "title": "Premium Shirts",
+    "description": "Crafted for the modern gentleman — from crisp formals to refined casuals",
+    "products": [
+      {
+        "id": 601,
+        "name": "Oxford White Formal Shirt",
+        "brand": "Royal Attire",
+        "price": "₹2,800",
+        "rating": 4.9,
+        "image": "/images/Oxford White Formal Shirt.jpg",
+        "description": "Premium Egyptian cotton formal shirt with spread collar",
+        "category": "shirts",
+        "badge": "Bestseller"
+      },
+      {
+        "id": 602,
+        "name": "Navy Linen Casual Shirt",
+        "brand": "Royal Attire",
+        "price": "₹2,200",
+        "rating": 4.7,
+        "image": "/images/Navy Linen Casual Shirt.jpg",
+        "description": "Breathable linen shirt perfect for warm-weather outings",
+        "category": "shirts"
+      },
+      {
+        "id": 603,
+        "name": "Charcoal Slim Fit Shirt",
+        "brand": "Heritage Formals",
+        "price": "₹3,100",
+        "rating": 4.8,
+        "image": "/images/Charcoal Slim Fit Shirt.jpg",
+        "description": "Slim-cut charcoal shirt for a sharp professional look",
+        "category": "shirts"
+      },
+      {
+        "id": 604,
+        "name": "Royal Blue Dress Shirt",
+        "brand": "Royal Attire",
+        "price": "₹2,600",
+        "rating": 4.9,
+        "image": "/images/Royal Blue Dress Shirt.jpg",
+        "description": "Vibrant royal blue with mother-of-pearl buttons",
+        "category": "shirts",
+        "badge": "New"
+      },
+      {
+        "id": 605,
+        "name": "Ivory Mandarin Collar Shirt",
+        "brand": "Heritage Formals",
+        "price": "₹3,400",
+        "rating": 4.8,
+        "image": "/images/Ivory Mandarin Collar Shirt.jpg",
+        "description": "Elegant ivory shirt with modern band collar",
+        "category": "shirts"
+      },
+      {
+        "id": 606,
+        "name": "Black Slim Tuxedo Shirt",
+        "brand": "Royal Formal",
+        "price": "₹4,200",
+        "rating": 5,
+        "image": "/images/Black Slim Tuxedo Shirt.jpg",
+        "description": "Pleated front tuxedo shirt with onyx studs",
+        "category": "shirts",
+        "badge": "Premium"
+      },
+      {
+        "id": 607,
+        "name": "Striped Poplin Shirt",
+        "brand": "Royal Attire",
+        "price": "₹1,900",
+        "rating": 4.5,
+        "image": "/images/Striped Poplin Shirt.jpg",
+        "description": "Classic hairline stripes in soft poplin fabric",
+        "category": "shirts"
+      },
+      {
+        "id": 608,
+        "name": "Pale Pink Oxford Shirt",
+        "brand": "Heritage Formals",
+        "price": "₹2,400",
+        "rating": 4.6,
+        "image": "/images/Pale Pink Oxford Shirt.jpg",
+        "description": "Soft pink oxford weave for smart-casual occasions",
+        "category": "shirts"
+      },
+      {
+        "id": 609,
+        "name": "Dobby Texture Shirt",
+        "brand": "Royal Attire",
+        "price": "₹2,750",
+        "rating": 4.7,
+        "image": "/images/Dobby Texture Shirt.jpg",
+        "description": "Subtle woven texture adds depth to any outfit",
+        "category": "shirts"
+      },
+      {
+        "id": 610,
+        "name": "Windowpane Check Shirt",
+        "brand": "Heritage Formals",
+        "price": "₹2,950",
+        "rating": 4.8,
+        "image": "/images/Windowpane Check Shirt.jpg",
+        "description": "Large windowpane check in navy and cream",
+        "category": "shirts"
+      },
+      {
+        "id": 611,
+        "name": "Burgundy Flannel Shirt",
+        "brand": "Royal Attire",
+        "price": "₹2,650",
+        "rating": 4.7,
+        "image": "/images/Burgundy Flannel Shirt.jpg",
+        "description": "Rich burgundy flannel for the cooler months",
+        "category": "shirts",
+        "badge": "New"
+      },
+      {
+        "id": 612,
+        "name": "White Linen Beach Shirt",
+        "brand": "Heritage Formals",
+        "price": "₹1,850",
+        "rating": 4.6,
+        "image": "/images/White Linen Beach Shirt.jpg",
+        "description": "Airy white linen for breezy seaside evenings",
+        "category": "shirts"
+      },
+      {
+        "id": 613,
+        "name": "Classic Denim Shirt",
+        "brand": "Rugged Elite",
+        "price": "₹2,100",
+        "rating": 4.5,
+        "image": "/images/Classic Denim Shirt.jpg",
+        "description": "Washed denim shirt with reinforced stitching",
+        "category": "shirts"
+      },
+      {
+        "id": 614,
+        "name": "Sage Green Casual Shirt",
+        "brand": "Royal Attire",
+        "price": "₹2,300",
+        "rating": 4.6,
+        "image": "/images/Sage Green Casual Shirt.jpg",
+        "description": "Muted sage green in premium cotton blend",
+        "category": "shirts"
+      },
+      {
+        "id": 615,
+        "name": "Herringbone Formal Shirt",
+        "brand": "Heritage Formals",
+        "price": "₹3,200",
+        "rating": 4.8,
+        "image": "/images/Herringbone Formal Shirt.jpg",
+        "description": "Herringbone weave shirt for boardroom presence",
+        "category": "shirts",
+        "badge": "Bestseller"
+      },
+      {
+        "id": 616,
+        "name": "Floral Print Resort Shirt",
+        "brand": "Royal Attire",
+        "price": "₹2,050",
+        "rating": 4.4,
+        "image": "/images/Floral Print Resort Shirt.jpg",
+        "description": "Tropical floral print for resort and leisure",
+        "category": "shirts"
+      },
+      {
+        "id": 617,
+        "name": "Midnight Navy Formal Shirt",
+        "brand": "Royal Formal",
+        "price": "₹3,600",
+        "rating": 4.9,
+        "image": "/images/Midnight Navy Formal Shirt.jpg",
+        "description": "Deep navy with hidden placket and French cuffs",
+        "category": "shirts",
+        "badge": "Premium"
+      },
+      {
+        "id": 618,
+        "name": "Sky Blue Twill Shirt",
+        "brand": "Heritage Formals",
+        "price": "₹2,500",
+        "rating": 4.7,
+        "image": "/images/Sky Blue Twill Shirt.jpg",
+        "description": "Light sky blue twill with contrast stitching",
+        "category": "shirts"
+      },
+      {
+        "id": 619,
+        "name": "Rust Micro Check Shirt",
+        "brand": "Royal Attire",
+        "price": "₹2,200",
+        "rating": 4.5,
+        "image": "/images/Rust Micro Check Shirt.jpg",
+        "description": "Earthy rust tone with micro check pattern",
+        "category": "shirts"
+      },
+      {
+        "id": 620,
+        "name": "Slim White Poplin Shirt",
+        "brand": "Heritage Formals",
+        "price": "₹2,700",
+        "rating": 4.8,
+        "image": "/images/Slim White Poplin Shirt.jpg",
+        "description": "Essential slim poplin for everyday sharp dressing",
+        "category": "shirts"
+      },
+      {
+        "id": 621,
+        "name": "Olive Utility Overshirt",
+        "brand": "Rugged Elite",
+        "price": "₹2,800",
+        "rating": 4.6,
+        "image": "/images/Olive Utility Overshirt.jpg",
+        "description": "Relaxed overshirt in military olive cotton",
+        "category": "shirts"
+      },
+      {
+        "id": 622,
+        "name": "Subtle Plaid Flannel Shirt",
+        "brand": "Royal Attire",
+        "price": "₹2,350",
+        "originalPrice": "₹3,000",
+        "rating": 4.7,
+        "image": "/images/Subtle Plaid Flannel Shirt.jpg",
+        "description": "Cozy plaid flannel for the weekend gentleman",
+        "category": "shirts",
+        "badge": "Sale"
+      }
+    ]
+  },
+  "pants": {
+    "title": "Premium Pants",
+    "description": "Tailored trousers and refined casuals for the well-dressed man",
+    "products": [
+      {
+        "id": 701,
+        "name": "Classic Wool Dress Trousers",
+        "brand": "Kingsmen Tailors",
+        "price": "₹5,500",
+        "rating": 4.9,
+        "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?q=80&w=800&auto=format&fit=crop",
+        "description": "Fine wool dress trousers with a sharp pleat",
+        "category": "pants",
+        "badge": "Bestseller"
+      },
+      {
+        "id": 702,
+        "name": "Navy Slim Chinos",
+        "brand": "Heritage Formals",
+        "price": "₹3,200",
+        "rating": 4.7,
+        "image": "/images/Navy Slim Chinos.jpg",
+        "description": "Stretch cotton chinos with a tapered silhouette",
+        "category": "pants"
+      },
+      {
+        "id": 703,
+        "name": "Charcoal Flat Front Trousers",
+        "brand": "Kingsmen Tailors",
+        "price": "₹4,800",
+        "rating": 4.8,
+        "image": "/images/Charcoal Flat Front Trousers.jpg",
+        "description": "Versatile charcoal trousers for office and events",
+        "category": "pants"
+      },
+      {
+        "id": 704,
+        "name": "Camel Pleated Trousers",
+        "brand": "Heritage Formals",
+        "price": "₹5,200",
+        "rating": 4.9,
+        "image": "/images/Camel Pleated Trousers.jpg",
+        "description": "Wide-leg pleated trousers in warm camel wool",
+        "category": "pants",
+        "badge": "New"
+      },
+      {
+        "id": 705,
+        "name": "Olive Cargo Utility Pants",
+        "brand": "Rugged Elite",
+        "price": "₹2,800",
+        "rating": 4.5,
+        "image": "/images/Olive Cargo Utility Pants.jpg",
+        "description": "Premium cargo pants with structured pockets",
+        "category": "pants"
+      },
+      {
+        "id": 706,
+        "name": "Black Tuxedo Trousers",
+        "brand": "Royal Formal",
+        "price": "₹6,500",
+        "rating": 5,
+        "image": "/images/Black Tuxedo Trousers.jpg",
+        "description": "Silk-stripe tuxedo trousers for formal occasions",
+        "category": "pants",
+        "badge": "Premium"
+      },
+      {
+        "id": 707,
+        "name": "Tan Linen Trousers",
+        "brand": "Heritage Formals",
+        "price": "₹3,600",
+        "rating": 4.6,
+        "image": "/images/Tan Linen Trousers.jpg",
+        "description": "Light and breezy linen trousers for summer",
+        "category": "pants"
+      },
+      {
+        "id": 708,
+        "name": "Grey Pinstripe Trousers",
+        "brand": "Kingsmen Tailors",
+        "price": "₹4,400",
+        "rating": 4.7,
+        "image": "/images/Grey Pinstripe Trousers.jpg",
+        "description": "Pinstripe formal trousers in medium grey wool",
+        "category": "pants"
+      },
+      {
+        "id": 709,
+        "name": "Dark Indigo Slim Jeans",
+        "brand": "Rugged Elite",
+        "price": "₹2,400",
+        "rating": 4.6,
+        "image": "/images/Dark Indigo Slim Jean.jpg",
+        "description": "Premium denim with a clean slim fit",
+        "category": "pants"
+      },
+      {
+        "id": 710,
+        "name": "Cream Cotton Drawstring Pants",
+        "brand": "Heritage Formals",
+        "price": "₹2,900",
+        "rating": 4.5,
+        "image": "/images/Cream Cotton Drawstring Pants.jpg",
+        "description": "Relaxed drawstring trousers for resort wear",
+        "category": "pants"
+      },
+      {
+        "id": 711,
+        "name": "Khaki Slim Fit Chinos",
+        "brand": "Heritage Formals",
+        "price": "₹3,000",
+        "rating": 4.7,
+        "image": "/images/Khaki Slim Fit Chinos.jpg",
+        "description": "Versatile khaki chinos for work and weekend",
+        "category": "pants",
+        "badge": "New"
+      },
+      {
+        "id": 712,
+        "name": "Burgundy Velvet Trousers",
+        "brand": "Royal Formal",
+        "price": "₹5,800",
+        "rating": 4.9,
+        "image": "/images/Burgundy Velvet Trousers.jpg",
+        "description": "Luxurious velvet trousers for evening engagements",
+        "category": "pants",
+        "badge": "Premium"
+      },
+      {
+        "id": 713,
+        "name": "White Linen Summer Pants",
+        "brand": "Heritage Formals",
+        "price": "₹3,400",
+        "rating": 4.6,
+        "image": "/images/White Linen Summer Pants.jpg",
+        "description": "Pure white linen for coastal sophistication",
+        "category": "pants"
+      },
+      {
+        "id": 714,
+        "name": "Dark Olive Slim Trousers",
+        "brand": "Kingsmen Tailors",
+        "price": "₹4,100",
+        "rating": 4.7,
+        "image": "/images/Dark Olive Slim Trousers.jpg",
+        "description": "Military-inspired olive trousers with refined cut",
+        "category": "pants"
+      },
+      {
+        "id": 715,
+        "name": "Slate Blue Jogger Pants",
+        "brand": "Rugged Elite",
+        "price": "₹2,600",
+        "rating": 4.5,
+        "image": "/images/Slate Blue Jogger Pants.jpg",
+        "description": "Premium tapered joggers for smart-casual looks",
+        "category": "pants"
+      },
+      {
+        "id": 716,
+        "name": "Light Grey Wool Trousers",
+        "brand": "Kingsmen Tailors",
+        "price": "₹5,100",
+        "rating": 4.8,
+        "image": "/images/Light Grey Wool Trousers.jpg",
+        "description": "Fine light grey wool for elegant formality",
+        "category": "pants",
+        "badge": "Bestseller"
+      },
+      {
+        "id": 717,
+        "name": "Rust Corduroy Trousers",
+        "brand": "Heritage Formals",
+        "price": "₹3,750",
+        "rating": 4.6,
+        "image": "/images/Rust Corduroy Trousers.jpg",
+        "description": "Textured corduroy trousers in warm rust tones",
+        "category": "pants"
+      },
+      {
+        "id": 718,
+        "name": "Black Skinny Dress Pants",
+        "brand": "Royal Formal",
+        "price": "₹4,300",
+        "rating": 4.7,
+        "image": "/images/Black Skinny Dress Pants.jpg",
+        "description": "Sharp skinny-cut black trousers for any occasion",
+        "category": "pants"
+      },
+      {
+        "id": 719,
+        "name": "Beige Linen Wide Leg",
+        "brand": "Heritage Formals",
+        "price": "₹3,900",
+        "rating": 4.8,
+        "image": "/images/Beige Linen Wide Leg.jpg",
+        "description": "Flowing wide-leg beige linen for island elegance",
+        "category": "pants",
+        "badge": "New"
+      },
+      {
+        "id": 720,
+        "name": "Stone Stretch Chinos",
+        "brand": "Kingsmen Tailors",
+        "price": "₹3,300",
+        "rating": 4.6,
+        "image": "/images/Stone Stretch Chinos.jpg",
+        "description": "Stone-coloured stretch chinos for active comfort",
+        "category": "pants"
+      },
+      {
+        "id": 721,
+        "name": "Forest Green Trousers",
+        "brand": "Rugged Elite",
+        "price": "₹3,500",
+        "rating": 4.7,
+        "image": "/images/Forest Green Trousers.jpg",
+        "description": "Bold forest green for a confident casual look",
+        "category": "pants"
+      },
+      {
+        "id": 722,
+        "name": "Classic Brown Corduroys",
+        "brand": "Heritage Formals",
+        "price": "₹3,100",
+        "originalPrice": "₹4,000",
+        "rating": 4.5,
+        "image": "/images/Classic Brown Corduroys.jpg",
+        "description": "Heritage brown cords for the weekend wardrobe",
+        "category": "pants",
+        "badge": "Sale"
+      }
+    ]
+  }
+}
