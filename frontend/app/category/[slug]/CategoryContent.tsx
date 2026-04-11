@@ -34,11 +34,9 @@ const CategoryContent = ({ slug }: CategoryContentProps) => {
   const [showSortMenu, setShowSortMenu] = useState(false);
   const [viewerOpen, setViewerOpen] = useState(false);
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
-  const [selectedSizes, setSelectedSizes] = useState<Record<number, string>>({});
+  const [selectedSizes, setSelectedSizes] = useState<Record<number, number>>({});
 
-  const SIZES = ['M', 'L', 'XL', 'XXL'];
-  const SIZE_CATEGORIES = ['shirts', 'pants', 'royal-suits'];
-  const showSizes = (category: string) => SIZE_CATEGORIES.includes(category);
+  const FOOTWEAR_SIZES = [6, 7, 8, 9, 10];
 
   // 🔐 Auth Guard — redirect to login if not signed in (client-side fallback)
   useEffect(() => {
@@ -66,14 +64,17 @@ const CategoryContent = ({ slug }: CategoryContentProps) => {
 
   const handleAddToCart = (product: Product) => {
     if (!isAuthenticated) { router.push('/login'); return; }
-    if (showSizes(product.category) && !selectedSizes[product.id]) {
-      alert('Please select a size before adding to cart!');
+    if (product.category === 'fine-footwear' && !selectedSizes[product.id]) {
+      alert('Please select a size before adding to cart.');
       return;
     }
     const priceNumber = parseInt(product.price.replace(/[^0-9]/g, ''));
+    const sizeSuffix = product.category === 'fine-footwear' && selectedSizes[product.id]
+      ? ` (Size ${selectedSizes[product.id]})`
+      : '';
     addItem({
       id: product.id,
-      name: product.name + (selectedSizes[product.id] ? ` (${selectedSizes[product.id]})` : ''),
+      name: product.name + sizeSuffix,
       brand: product.brand,
       price: priceNumber,
       image: product.image,
@@ -261,19 +262,19 @@ const CategoryContent = ({ slug }: CategoryContentProps) => {
                     )}
                   </div>
 
-                  {/* Size Selector for Shirts, Pants, Suits */}
-                  {showSizes(product.category) && (
+                  {/* Size Selector - only for footwear */}
+                  {product.category === 'fine-footwear' && (
                     <div className="mb-4">
-                      <p className="text-white/50 text-xs uppercase tracking-wider mb-2">Select Size</p>
+                      <p className="text-white/60 text-xs mb-2 uppercase tracking-wider">Select Size (UK)</p>
                       <div className="flex gap-2 flex-wrap">
-                        {SIZES.map((size) => (
+                        {FOOTWEAR_SIZES.map((size) => (
                           <button
                             key={size}
                             onClick={() => setSelectedSizes(prev => ({ ...prev, [product.id]: size }))}
-                            className={`w-10 h-10 rounded border text-sm font-medium transition-all duration-200 ${
+                            className={`w-9 h-9 rounded text-sm font-semibold border transition-all duration-200 ${
                               selectedSizes[product.id] === size
                                 ? 'bg-royal-gold text-royal-black border-royal-gold'
-                                : 'border-white/20 text-white/70 hover:border-royal-gold hover:text-royal-gold'
+                                : 'bg-transparent text-white/70 border-white/20 hover:border-royal-gold hover:text-royal-gold'
                             }`}
                           >
                             {size}
