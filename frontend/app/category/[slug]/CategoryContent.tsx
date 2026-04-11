@@ -34,9 +34,20 @@ const CategoryContent = ({ slug }: CategoryContentProps) => {
   const [showSortMenu, setShowSortMenu] = useState(false);
   const [viewerOpen, setViewerOpen] = useState(false);
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
-  const [selectedSizes, setSelectedSizes] = useState<Record<number, number>>({});
+  const [selectedSizes, setSelectedSizes] = useState<Record<number, string | number>>({});
 
   const FOOTWEAR_SIZES = [6, 7, 8, 9, 10];
+  const SHIRT_SIZES = ['S', 'M', 'L', 'XL', 'XXL'];
+  const PANT_SIZES = [30, 32, 34, 36, 38];
+  const SUIT_SIZES = [38, 40, 42, 44, 46];
+
+  const getSizeOptions = (category: string) => {
+    if (category === 'fine-footwear') return { label: 'Size (UK)', options: FOOTWEAR_SIZES };
+    if (category === 'shirts') return { label: 'Size', options: SHIRT_SIZES };
+    if (category === 'pants') return { label: 'Waist Size', options: PANT_SIZES };
+    if (category === 'royal-suits') return { label: 'Chest Size', options: SUIT_SIZES };
+    return null;
+  };
 
   // 🔐 Auth Guard — redirect to login if not signed in (client-side fallback)
   useEffect(() => {
@@ -64,12 +75,14 @@ const CategoryContent = ({ slug }: CategoryContentProps) => {
 
   const handleAddToCart = (product: Product) => {
     if (!isAuthenticated) { router.push('/login'); return; }
-    if (product.category === 'fine-footwear' && !selectedSizes[product.id]) {
-      alert('Please select a size before adding to cart.');
+    const sizeConfig = getSizeOptions(product.category);
+    
+    if (sizeConfig && !selectedSizes[product.id]) {
+      alert(`Please select a ${sizeConfig.label.toLowerCase()} before adding to cart.`);
       return;
     }
     const priceNumber = parseInt(product.price.replace(/[^0-9]/g, ''));
-    const sizeSuffix = product.category === 'fine-footwear' && selectedSizes[product.id]
+    const sizeSuffix = sizeConfig && selectedSizes[product.id]
       ? ` (Size ${selectedSizes[product.id]})`
       : '';
     addItem({
@@ -262,27 +275,31 @@ const CategoryContent = ({ slug }: CategoryContentProps) => {
                     )}
                   </div>
 
-                  {/* Size Selector - only for footwear */}
-                  {product.category === 'fine-footwear' && (
-                    <div className="mb-4">
-                      <p className="text-white/60 text-xs mb-2 uppercase tracking-wider">Select Size (UK)</p>
-                      <div className="flex gap-2 flex-wrap">
-                        {FOOTWEAR_SIZES.map((size) => (
-                          <button
-                            key={size}
-                            onClick={() => setSelectedSizes(prev => ({ ...prev, [product.id]: size }))}
-                            className={`w-9 h-9 rounded text-sm font-semibold border transition-all duration-200 ${
-                              selectedSizes[product.id] === size
-                                ? 'bg-royal-gold text-royal-black border-royal-gold'
-                                : 'bg-transparent text-white/70 border-white/20 hover:border-royal-gold hover:text-royal-gold'
-                            }`}
-                          >
-                            {size}
-                          </button>
-                        ))}
+                  {/* Size Selector */}
+                  {(() => {
+                    const sizeConfig = getSizeOptions(product.category);
+                    if (!sizeConfig) return null;
+                    return (
+                      <div className="mb-4">
+                        <p className="text-white/60 text-xs mb-2 uppercase tracking-wider">Select {sizeConfig.label}</p>
+                        <div className="flex gap-2 flex-wrap">
+                          {sizeConfig.options.map((size) => (
+                            <button
+                              key={size}
+                              onClick={() => setSelectedSizes(prev => ({ ...prev, [product.id]: size }))}
+                              className={`w-9 h-9 rounded text-sm font-semibold border transition-all duration-200 ${
+                                selectedSizes[product.id] === size
+                                  ? 'bg-royal-gold text-royal-black border-royal-gold'
+                                  : 'bg-transparent text-white/70 border-white/20 hover:border-royal-gold hover:text-royal-gold'
+                              }`}
+                            >
+                              {size}
+                            </button>
+                          ))}
+                        </div>
                       </div>
-                    </div>
-                  )}
+                    );
+                  })()}
 
                   {/* Add to Cart Button - always visible */}
                   <button
