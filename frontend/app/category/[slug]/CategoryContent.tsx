@@ -37,9 +37,9 @@ const CategoryContent = ({ slug }: CategoryContentProps) => {
   const [selectedSizes, setSelectedSizes] = useState<Record<number, string | number>>({});
 
   const FOOTWEAR_SIZES = [6, 7, 8, 9, 10];
-  const SHIRT_SIZES = ['S', 'M', 'L', 'XL', 'XXL'];
-  const PANT_SIZES = [30, 32, 34, 36, 38];
-  const SUIT_SIZES = [38, 40, 42, 44, 46];
+  const SHIRT_SIZES = ['M', 'L', 'XL', 'XXL'];
+  const PANT_SIZES = ['M', 'L', 'XL', 'XXL'];
+  const SUIT_SIZES = ['M', 'L', 'XL', 'XXL'];
 
   const getSizeOptions = (category: string) => {
     if (category === 'fine-footwear') return { label: 'Size (UK)', options: FOOTWEAR_SIZES };
