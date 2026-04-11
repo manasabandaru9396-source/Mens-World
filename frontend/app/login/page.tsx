@@ -190,7 +190,7 @@ const UserLogin = () => {
 
         {/* Footer */}
         <p className="text-center text-white/30 text-sm mt-6">
-          &copy; 2024 Men&apos;s World. All rights reserved.
+          &copy; 2026 Men&apos;s World. All rights reserved.
         </p>
       </div>
     </div>
